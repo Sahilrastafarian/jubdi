@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* 1. Define Brand & Semantic Colors */
+  --color-brand: #3d634d;
+  --color-base: var(--bg-primary);
+  --color-surface: var(--bg-secondary);
+  --color-on-base: var(--text-main);
+  
+  /* 2. Define Typography */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  /* 3. Global Transitions */
+  --transition-theme: background-color 0.5s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Remove the @media (prefers-color-scheme: dark) and replace with this */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --text-main: #111827;
+}
+
+/* This triggers when the 'dark' class is added to the <html> tag */
+.dark {
+  --bg-primary: #0a110d;
+  --bg-secondary: #16221c;
+  --text-main: #f3f4f6;
+}
+
+/* 6. Base Layer Reset & Smoothness */
+@layer base {
+  body {
+    @apply transition-[var(--transition-theme)] antialiased;
+  }
+  
+  /* Make images feel minimalist by default */
+  img {
+    @apply transition-all duration-700;
+  }
+}
+
+/* 7. Custom Component Utilities */
+@layer components {
+  .btn-minimal {
+    @apply border border-on-base/20 px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-on-base hover:text-base transition-all duration-300;
+  }
+}

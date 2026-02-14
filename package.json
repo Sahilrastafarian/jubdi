@@ -1,0 +1,28 @@
+{
+  "name": "alpha",
+  "version": "1.0.0",
+  "description": "Tourism website to show people the way of apple with tea and a short walk.",
+  "keywords": [],
+  "homepage": "https://github.com/Sahilrastafarian/alpha#readme",
+  "bugs": {
+    "url": "https://github.com/Sahilrastafarian/alpha/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sahilrastafarian/alpha.git"
+  },
+  "license": "ISC",
+  "author": "sahil",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx @tailwindcss/cli -i ./src/assets/css/input.css -o ./dist/tailwind.css --content './index.html' --content './**/*.html' --minify",
+    "dev": "npx @tailwindcss/cli -i ./src/assets/css/input.css -o ./dist/tailwind.css --content './index.html' --content './**/*.html' --watch"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18"
+  }
+}

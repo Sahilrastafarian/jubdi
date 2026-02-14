@@ -1,0 +1,36 @@
+# Dependencies
+# We don't upload these because Cloudflare installs them fresh during build
+node_modules/
+.pnp
+.pnp.js
+
+# Environment / Sensitive Data
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build Outputs
+# If you want Cloudflare to build your CSS, you usually ignore the dist folder
+# However, for simple sites, some people keep it. For Jubdi, let's ignore it:
+dist/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor Private Folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Server logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

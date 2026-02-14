@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="/src/assets/js/analytics.js" async></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Get in Touch with the Jubdi Team in Kufri</title>
+    <meta name="description" content="Have questions about Kufri's hidden trails or our Himalayan photography? Reach out to Jubdi. We're here to help you navigate the high-altitude soul of Himachal.">
+    <meta name="keywords" content="Contact Jubdi, Kufri travel help, Shimla photography inquiry, Himalayan trail guide contact">
+
+    <meta property="og:title" content="Connect with Jubdi — Kufri, Himachal Pradesh">
+    <meta property="og:description" content="Planning a trip to the higher hills? Message us for insider tips on Kufri's best-kept secrets.">
+
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "mainEntity": {
+            "@type": "LocalBusiness",
+            "name": "Jubdi",
+            "image": "https://jubdi.com/assets/images/logo.png",
+            "email": "hello@jubdi.com",
+            "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Kufri",
+            "addressRegion": "HP",
+            "addressCountry": "IN"
+            },
+            "description": "Minimalist Himalayan exploration and photography collective based in Kufri."
+        }
+        }
+    </script>
+
+    <link rel="stylesheet" href="/dist/tailwind.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+    </style>
+    <script src="/src/assets/js/check_theme.js"></script>
+</head>
+<body class="bg-base text-on-base antialiased">
+
+    <nav class="flex items-center justify-between px-6 py-6 bg-base/80 backdrop-blur-md sticky top-0 z-50 border-b border-on-base/5">
+        <div class="flex items-center gap-2">
+            <a href="/" class="text-lg font-bold tracking-tighter uppercase">Jubdi</a>
+        </div>
+
+        <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
+            <a href="/" class="hover:text-brand transition">Home</a>
+            <a href="/about/index.html" class="hover:text-brand transition">About</a>
+            <span class="text-brand">Contact</span>
+        </div>
+
+        <button id="theme-toggle" class="p-2">
+            <span class="dark:hidden text-lg">🌙</span>
+            <span class="hidden dark:inline text-lg">☀️</span>
+        </button>
+    </nav>
+
+    <main class="max-w-6xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-20">
+        
+        <div>
+            <h1 class="font-serif text-5xl md:text-6xl mb-8 tracking-tight">Get in Touch</h1>
+            <p class="text-on-base/60 text-lg mb-12 leading-relaxed font-medium">
+                Have questions about a trail? Need help finding the best Siddu in town? 
+                Our local team is ready to help you plan the perfect Shimla getaway.
+            </p>
+
+            <div class="space-y-10">
+                <!-- <div class="flex items-start gap-6 group">
+                    <div class="w-12 h-12 bg-brand/10 text-brand rounded-full flex items-center justify-center shrink-0 font-bold text-xs">WA</div>
+                    <div>
+                        <h3 class="font-bold text-sm uppercase tracking-widest mb-1">WhatsApp</h3>
+                        <p class="text-on-base/50 text-sm mb-3">Fastest for quick tour queries.</p>
+                        <a href="https://wa.me/91XXXXXXXXXX" class="text-brand font-bold hover:underline decoration-brand/30 underline-offset-4">Message us →</a>
+                    </div>
+                </div> -->
+
+                <div class="flex items-start gap-6 group">
+                    <div class="w-12 h-12 bg-on-base/5 text-on-base/60 rounded-full flex items-center justify-center shrink-0 font-bold text-xs">EM</div>
+                    <div>
+                        <h3 class="font-bold text-sm uppercase tracking-widest mb-1">Email</h3>
+                        <p class="text-on-base/50 text-sm mb-3">For detailed itineraries or partnerships.</p>
+                        <a href="mailto:hello@jubdi.com" class="text-on-base/80 font-bold hover:underline decoration-on-base/30 underline-offset-4">hello@jubdi.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand/20 bg-brand/5">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-2 rounded-full bg-brand opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-brand"></span>
+                </span>
+                <span class="text-[10px] font-bold uppercase tracking-widest text-brand">Typical response: 2 hours</span>
+            </div>
+        </div>
+
+        <div class="bg-surface p-10 rounded-3xl border border-on-base/5">
+            <h2 class="font-serif text-2xl mb-8 italic">Send a message</h2>
+            <form id="contact-form" class="space-y-6">
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-on-base/40 mb-3">Your Name</label>
+                    <input type="text" name="name" placeholder="Eample luffy" class="...">
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-on-base/40 mb-3">Email Address</label>
+                    <input type="email" name="email" placeholder="name@example.com" class="...">
+                </div>
+                <div>
+                    <label class="block text-[10px] font-bold uppercase tracking-[0.2em] text-on-base/40 mb-3">Message</label>
+                    <textarea name="message" rows="4" placeholder="..." class="..."></textarea>
+                </div>
+                <button type="submit" class="...">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+    </main>
+
+    <section class="max-w-6xl mx-auto px-6 mb-24">
+        <!-- <div class="relative h-80 bg-surface rounded-3xl flex items-center justify-center overflow-hidden border border-on-base/5"> -->
+            <!-- <img src="https://images.unsplash.com/photo-1597075095404-129680e06000?auto=format&fit=crop&q=80&w=1200" 
+                 class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale" alt="Shimla Map"> -->
+            <div class="relative z-10 bg-base px-8 py-3 rounded-full text-on-base shadow-xl border border-on-base/10 font-bold text-xs uppercase tracking-widest">
+                Based in Shimla, HP 🏔️
+            </div>
+        <!-- </div> -->
+    </section>
+    <script src="/src/assets/js/view_mode_toggle.js"></script>
+    <script src="/src/assets/js/mail.js"></script>
+</body>
+</html>

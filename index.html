@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="./src/assets/js/analytics.js" async></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jubdi | Shimla Through a Local's Lens</title>
+    <meta name="description" content="Beyond the Ridge: Discover Kufri through curated horse trails, snowy peaks, and the Himalayan Nature Park. Your minimalist guide to the high-altitude soul of Himachal.">
+    <meta name="keywords" content="Kufri, Shimla, Himalayan Nature Park, Mahasu Peak, Kufri adventure, high altitude photography, Himachal travel, Kufri Homestay">
+
+    <meta property="og:title" content="Jubdi — Explore the Heights of Kufri">
+    <meta property="og:description" content="Curated experiences in Kufri, from Mahasu Peak views to hidden forest walks.">
+
+    <meta name="author" content="Jubdi">
+
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Jubdi",
+        "alternateName": "Jubdi Kufri",
+        "url": "https://jubdi.com",
+        "description": "A minimalist exploration of Kufri through curated trails and Himalayan photography.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Jubdi",
+            "logo": {
+            "@type": "ImageObject",
+            "url": "https://jubdi.com/assets/images/logo.png"
+            }
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://jubdi.com/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+        }
+    </script>
+
+    <link rel="stylesheet" href="./dist/tailwind.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Ensuring smooth transitions for theme switching */
+        * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+    </style>
+    <script src="./src/assets/js/check_theme.js"></script>
+</head>
+<body class="bg-base text-on-base antialiased">
+
+    <nav class="flex items-center justify-between px-6 py-6 bg-base/80 backdrop-blur-md sticky top-0 z-50 border-b border-on-base/5">
+        <div class="flex items-center gap-2">
+            <a href="/" class="text-lg font-bold tracking-tighter uppercase">Jubdi</a>
+        </div>
+
+        <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
+            <a href="./about/index.html" class="hover:text-brand transition">About</a>
+            <a href="./contact/index.html" class="hover:text-brand transition">Contact</a>
+        </div>
+
+        <button id="theme-toggle" class="p-2">
+            <span class="dark:hidden text-lg">🌙</span>
+            <span class="hidden dark:inline text-lg">☀️</span>
+        </button>
+    </nav>
+
+    <header class="relative h-[80vh] flex items-center px-6 md:px-16 overflow-hidden">
+        <div class="max-w-4xl z-10">
+            <h1 class="font-serif text-6xl md:text-8xl tracking-tight mb-6 leading-[0.9]">
+                Shimla <br> <span class="text-brand">Through a Local’s Lens</span>
+            </h1>
+            <p class="text-lg md:text-xl text-on-base/60 max-w-xl mb-10 font-medium">
+                Unlock the hidden trails and authentic flavors of the Queen of Hills. No fluff, just the real Shimla.
+            </p>
+            <div class="flex gap-4">
+                <!-- <button class="bg-brand text-white px-8 py-4 rounded-full font-bold text-sm hover:scale-105 transition">
+                    Explore the Map
+                </button> -->
+            </div>
+        </div>
+        <div class="absolute right-0 top-0 w-1/2 h-full hidden lg:block">
+            <!-- <img src="hero-bg.jpg" class="w-full h-full object-cover grayscale opacity-50 hover:grayscale-0 transition duration-1000" alt="Shimla Landscape"> -->
+            <div class="absolute inset-0 bg-gradient-to-r from-base to-transparent"></div>
+        </div>
+    </header>
+
+    <section class="max-w-7xl mx-auto px-6 py-24">
+        <div class="grid md:grid-cols-3 gap-12">
+<!--             
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface mb-6">
+                    <img src="https://images.unsplash.com/photo-1626777553732-48062d1518a2?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700" alt="Siddu">
+                </div>
+                <h3 class="font-serif text-2xl mb-2">The Food Map</h3>
+                <p class="text-on-base/50 text-sm leading-relaxed">Finding the best Siddu and Madra in the narrow lanes of Lower Bazaar.</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface mb-6">
+                    <img src="https://images.unsplash.com/photo-1589136142550-c2d478d052b1?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700" alt="Trail">
+                </div>
+                <h3 class="font-serif text-2xl mb-2">Hidden Gems</h3>
+                <p class="text-on-base/50 text-sm leading-relaxed">Beyond the Ridge: Cedar forests and colonial ruins only locals know.</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface mb-6">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-700" alt="Office view">
+                </div>
+                <h3 class="font-serif text-2xl mb-2">Workations</h3>
+                <p class="text-on-base/50 text-sm leading-relaxed">The best corners of Shimla with high-speed fiber and mountain views.</p>
+            </div> -->
+
+        </div>
+    </section>
+
+    <footer class="border-t border-on-base/5 py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div>
+                <h4 class="font-serif text-3xl mb-4 italic">Jubdi.</h4>
+                <p class="text-on-base/40 text-sm max-w-xs">Authentic, sustainable, and local adventures in the Himalayas.</p>
+            </div>
+            <div class="flex gap-16">
+                <!-- <div class="flex flex-col gap-3 text-xs font-bold uppercase tracking-widest">
+                    <span class="text-on-base/30">Connect</span>
+                    <a href="#" class="hover:text-brand">Instagram</a>
+                    <a href="#" class="hover:text-brand">WhatsApp</a>
+                </div>
+                <div class="flex flex-col gap-3 text-xs font-bold uppercase tracking-widest">
+                    <span class="text-on-base/30">Legal</span>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div> -->
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 text-[10px] uppercase tracking-[0.2em] text-on-base/30">
+            © 2026 Jubdi Shimla. Made in the Hills.
+        </div>
+    </footer>
+    <script src="./src/assets/js/view_mode_toggle.js"></script>
+</body>
+</html>
