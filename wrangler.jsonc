@@ -1,0 +1,8 @@
+{
+  "name": "jubdi",
+  "compatibility_date": "2026-02-15",
+  "assets": {
+    "directory": "./", // This tells Cloudflare your HTML is in the root
+    "binding": "ASSETS"
+  }
+}
