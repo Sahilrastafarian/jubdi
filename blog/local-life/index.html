@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="/src/assets/js/analytics.js" async></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Life | Field Notes — Jubdi</title>
+    
+    <link rel="stylesheet" href="/dist/tailwind.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Maintaining consistency with root transitions */
+        * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+    </style>
+    <script src="/src/assets/js/check_theme.js"></script>
+</head>
+<body class="bg-base text-on-base antialiased">
+
+    <nav class="flex items-center justify-between px-6 py-6 bg-base/80 backdrop-blur-md sticky top-0 z-50 border-b border-on-base/5">
+        <div class="flex items-center gap-2">
+            <a href="/" class="text-lg font-bold tracking-tighter uppercase">Jubdi</a>
+        </div>
+
+        <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
+            <a href="/" class="hover:text-brand transition">Home</a>
+            <a href="/blog/index.html" class="text-brand transition">Blog</a>
+            <a href="/about/index.html" class="hover:text-brand transition">About</a>            
+            <a href="/contact/index.html" class="hover:text-brand transition">Contact</a>
+        </div>
+
+        <button id="theme-toggle" class="p-2">
+            <span class="dark:hidden text-lg">🌙</span>
+            <span class="hidden dark:inline text-lg">☀️</span>
+        </button>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-6 pt-20 pb-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-on-base/5 pb-12">
+            <div class="max-w-2xl">
+                <a href="/blog/index.html" class="text-[10px] uppercase tracking-[0.3em] text-brand font-bold mb-4 block hover:opacity-70 transition">
+                    ← Field Notes
+                </a>
+                <h1 class="font-serif text-5xl md:text-7xl tracking-tight leading-none">
+                    Local <span class="italic text-on-base/20">Life</span>
+                </h1>
+            </div>
+            <p class="text-sm text-on-base/40 font-medium max-w-xs leading-relaxed">
+                Documenting the traditions, flavors, and daily rhythms of the higher Himalayas. Stories from the kitchen to the forest.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 py-20 pb-32">
+        <div class="grid md:grid-cols-2 gap-x-16 gap-y-24">
+            
+            <article class="group cursor-pointer">
+                <a href="/blog/local-life/winter-in-kufri/index.html" class="block">
+                    <div class="aspect-video overflow-hidden rounded-2xl bg-surface mb-8">
+                        <img src="https://images.jubdi.com/blog/local_life/siddu-landscape.webp" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-1000" 
+                             alt="Traditional Siddu">
+                    </div>
+                    <div class="max-w-xl">
+                        <time class="text-[10px] uppercase tracking-widest text-on-base/30 font-bold">February 18, 2026</time>
+                        <h2 class="font-serif text-3xl md:text-4xl mt-3 mb-4 group-hover:text-brand transition-colors italic">
+                            The Winter Ritual of Siddu
+                        </h2>
+                        <p class="text-on-base/50 text-sm md:text-base leading-relaxed line-clamp-2">
+                            A deep dive into the fermentation process that defines Himachali winter soul food, and where to find the last wood-fired kitchens.
+                        </p>
+                    </div>
+                </a>
+            </article>
+
+            <!-- <article class="group cursor-pointer">
+                <a href="./kath-kuni-architecture/index.html" class="block">
+                    <div class="aspect-video overflow-hidden rounded-2xl bg-surface mb-8">
+                        <img src="https://images.jubdi.com/blog/local_life/architecture-md.webp" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition duration-1000" 
+                             alt="Himalayan Architecture">
+                    </div>
+                    <div class="max-w-xl">
+                        <time class="text-[10px] uppercase tracking-widest text-on-base/30 font-bold">February 10, 2026</time>
+                        <h2 class="font-serif text-3xl md:text-4xl mt-3 mb-4 group-hover:text-brand transition-colors italic">
+                            Shadows of Kath-Kuni
+                        </h2>
+                        <p class="text-on-base/50 text-sm md:text-base leading-relaxed line-clamp-2">
+                            Exploring the earthquake-resistant logic and aesthetic of ancient Himalayan timber-bonding architecture in Kufri.
+                        </p>
+                    </div>
+                </a>
+            </article> -->
+
+        </div>
+    </main>
+
+    <footer class="border-t border-on-base/5 py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div>
+                <h4 class="font-serif text-3xl mb-4 italic">Jubdi.</h4>
+                <p class="text-on-base/40 text-sm max-w-xs">Authentic, sustainable, and local adventures in the Himalayas.</p>
+            </div>
+            <div class="flex gap-16">
+                <!-- <div class="flex flex-col gap-3 text-xs font-bold uppercase tracking-widest">
+                    <span class="text-on-base/30">Connect</span>
+                    <a href="https://instagram.com/jubdi" class="hover:text-brand transition">Instagram</a>
+                </div> -->
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 text-[10px] uppercase tracking-[0.2em] text-on-base/30">
+            © 2026 Jubdi Shimla. Made in the Hills.
+        </div>
+    </footer>
+
+    <script src="/src/assets/js/view_mode_toggle.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script src="/src/assets/js/analytics.js" async></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Winter Ritual of Siddu | Jubdi</title>
+    
+    <link rel="stylesheet" href="/dist/tailwind.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
+        /* Ensuring long-form text is beautiful */
+        .prose p { margin-bottom: 2rem; font-size: 1.125rem; }
+    </style>
+    <script src="/src/assets/js/check_theme.js"></script>
+</head>
+<body class="bg-base text-on-base antialiased">
+
+    <nav class="flex items-center justify-between px-6 py-6 bg-base/80 backdrop-blur-md sticky top-0 z-50 border-b border-on-base/5">
+        <div class="flex items-center gap-2">
+            <a href="/" class="text-lg font-bold tracking-tighter uppercase">Jubdi</a>
+        </div>
+        <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
+            <a href="/" class="hover:text-brand transition">Home</a>
+            <a href="/blog/index.html" class="text-brand transition">Blog</a>
+            <a href="/about/index.html" class="hover:text-brand transition">About</a>            
+            <a href="/contact/index.html" class="hover:text-brand transition">Contact</a>
+        </div>
+        <button id="theme-toggle" class="p-2">
+            <span class="dark:hidden text-lg">🌙</span>
+            <span class="hidden dark:inline text-lg">☀️</span>
+        </button>
+    </nav>
+
+    <article>
+        <header class="max-w-4xl mx-auto px-6 pt-20 pb-12 text-center">
+            <a href="/blog/local-life/index.html" class="text-[10px] uppercase tracking-[0.3em] text-brand font-bold mb-6 block hover:opacity-70 transition">
+                ← Local Life
+            </a>
+            <h1 class="font-serif text-5xl md:text-7xl tracking-tight leading-tight mb-8">
+                The Winter Ritual <br> <span class="italic text-on-base/20">of Siddu</span>
+            </h1>
+            <div class="flex items-center justify-center gap-4 text-[10px] uppercase tracking-widest text-on-base/40 font-bold">
+                <time datetime="2026-02-18">February 18, 2026</time>
+                <span class="w-1 h-1 bg-brand rounded-full"></span>
+                <span>8 Min Read</span>
+            </div>
+        </header>
+
+        <div class="max-w-7xl mx-auto px-6 mb-20">
+            <div class="aspect-video overflow-hidden rounded-3xl bg-surface">
+                <img src="https://images.jubdi.com/blog/local-life/siddu-hero.webp" 
+                     class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000" 
+                     alt="Steaming Siddu in a traditional kitchen">
+            </div>
+        </div>
+
+        <main class="max-w-3xl mx-auto px-6 pb-24 prose dark:prose-invert">
+            <p class="text-xl md:text-2xl font-serif italic text-on-base/60 mb-12 leading-relaxed">
+                In the heart of a Kufri winter, when the cedar branches bow under the weight of fresh snow, there is a specific warmth that only a wood-fired kitchen can provide.
+            </p>
+            
+            <p>The first few paragraphs of your story. Establish the setting and the mood before introducing the next visual element.</p>
+            
+            <figure class="my-16">
+                <div class="aspect-video overflow-hidden rounded-2xl bg-surface">
+                    <img src="https://images.jubdi.com/blog/local-life/siddu-process.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Fermenting dough">
+                </div>
+                <figcaption class="text-[10px] uppercase tracking-widest text-on-base/30 mt-4 text-center font-bold">The dough requires a slow, high-altitude fermentation.</figcaption>
+            </figure>
+
+            <h2 class="font-serif text-3xl mt-16 mb-6">The Secret is in the Fermentation</h2>
+            <p>Detailed explanation of the process. Since this text might be long, we break it up with a 50/50 grid next.</p>
+
+            <div class="grid grid-cols-2 gap-4 my-16">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface">
+                    <img src="https://images.jubdi.com/blog/local-life/ingredients-1.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Walnut filling">
+                </div>
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface">
+                    <img src="https://images.jubdi.com/blog/local-life/ingredients-2.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Local spices">
+                </div>
+            </div>
+
+            <p>Continuing the story here. The grid above allows you to show two related details (like ingredients) without taking up too much vertical space.</p>
+
+        </main>
+
+        <div class="max-w-5xl mx-auto px-6 mb-20">
+            <div class="aspect-[21/9] overflow-hidden rounded-3xl bg-surface">
+                <img src="https://images.jubdi.com/blog/local-life/kitchen-wide.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Wide shot of the Himalayan kitchen">
+            </div>
+        </div>
+
+        <main class="max-w-3xl mx-auto px-6 pb-24 prose dark:prose-invert">
+            <p>The final conclusion of your blog post. After the wide cinematic shot above, the reader is ready for the closing thoughts.</p>
+        </main>
+    </article>
+
+    <section class="bg-surface py-24 border-t border-on-base/5">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-end justify-between mb-12">
+                <div>
+                    <span class="text-[10px] uppercase tracking-[0.3em] text-brand font-bold mb-2 block">Discovery</span>
+                    <h4 class="font-serif text-4xl">Keep Exploring</h4>
+                </div>
+                <a href="../../index.html" class="text-xs font-bold uppercase tracking-widest border-b border-brand pb-1 hover:text-brand transition">View All Field Notes</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <a href="../../stays-near-kufri/cedar-loft/index.html" class="group block">
+                    <div class="aspect-[4/5] overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.jubdi.com/blog/stays/loft-md.webp" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" alt="Cedar Loft">
+                    </div>
+                    <span class="text-[9px] uppercase tracking-widest text-on-base/40 font-bold">Stays</span>
+                    <h5 class="font-serif text-2xl mt-2 group-hover:text-brand transition">Architecture in the Clouds</h5>
+                </a>
+
+                <a href="../../trails/mahasu-peak/index.html" class="group block">
+                    <div class="aspect-[4/5] overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.jubdi.com/blog/trails/peak-md.webp" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" alt="Mahasu Peak">
+                    </div>
+                    <span class="text-[9px] uppercase tracking-widest text-on-base/40 font-bold">Trails</span>
+                    <h5 class="font-serif text-2xl mt-2 group-hover:text-brand transition">Beyond Mahasu Peak</h5>
+                </a>
+
+                <a href="../architecture-heritage/index.html" class="group block">
+                    <div class="aspect-[4/5] overflow-hidden rounded-2xl mb-6">
+                        <img src="https://images.jubdi.com/blog/local-life/architecture-md.webp" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-700" alt="Kath Kuni Architecture">
+                    </div>
+                    <span class="text-[9px] uppercase tracking-widest text-on-base/40 font-bold">Local Life</span>
+                    <h5 class="font-serif text-2xl mt-2 group-hover:text-brand transition">Shadows of Kath-Kuni</h5>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-on-base/5 py-20 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+            <div>
+                <h4 class="font-serif text-3xl mb-4 italic">Jubdi.</h4>
+                <p class="text-on-base/40 text-sm max-w-xs">Authentic, sustainable, and local adventures in the Himalayas.</p>
+            </div>
+            <div class="flex gap-16">
+                <!-- <div class="flex flex-col gap-3 text-xs font-bold uppercase tracking-widest">
+                    <span class="text-on-base/30">Connect</span>
+                    <a href="https://instagram.com/jubdi" class="hover:text-brand transition">Instagram</a>
+                </div> -->
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-20 text-[10px] uppercase tracking-[0.2em] text-on-base/30">
+            © 2026 Jubdi Shimla. Made in the Hills.
+        </div>
+    </footer>
+
+    <script src="/src/assets/js/view_mode_toggle.js"></script>
+</body>
+</html>
