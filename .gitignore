@@ -34,3 +34,7 @@ desktop.ini
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Photos
+raw_photos/
+dist_photos/
