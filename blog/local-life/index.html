@@ -2,8 +2,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script src="/src/assets/js/analytics.js" async></script>
+    <link rel="preconnect" href="https://images.jubdi.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://jubdi.com/blog/local-life/">
     <title>Local Life | Field Notes — Jubdi</title>
     <meta name="description" content="Documenting the traditions, flavors, and daily rhythms of Kufri — from wood-fired kitchens to ancient forest rituals.">
     <meta name="keywords" content="Kufri local life, Himachali food, Siddu recipe, Kufri traditions, Himalayan culture, local stories Shimla">
@@ -28,7 +31,9 @@
         /* Maintaining consistency with root transitions */
         * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
     </style>
-    <script src="/src/assets/js/check_theme.js"></script>
+    <script>
+        (function(){try{var t=localStorage.getItem('theme'),d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(t==='dark'||(!t&&d))document.documentElement.classList.add('dark')}catch(e){}})();
+    </script>
 </head>
 <body class="bg-base text-on-base antialiased">
 
@@ -139,5 +144,6 @@
     </footer>
 
     <script src="/src/assets/js/view_mode_toggle.js"></script>
+    <script src="/src/assets/js/analytics.js" defer></script>
 </body>
 </html>

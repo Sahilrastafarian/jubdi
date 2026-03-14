@@ -2,8 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <script src="/src/assets/js/analytics.js" async></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://jubdi.com/gallery/">
     <title>Gallery | Kufri Through a Local's Lens — Jubdi</title>
     <meta name="description" content="A visual archive of Kufri — snow-dusted cedar forests, apple orchards in bloom, and the quiet life of the hills.">
     <meta name="keywords" content="Kufri photography, Shimla gallery, Himalayan photos, Jubdi images">
@@ -26,7 +28,9 @@
     <style>
         * { transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; }
     </style>
-    <script src="/src/assets/js/check_theme.js"></script>
+    <script>
+        (function(){try{var t=localStorage.getItem('theme'),d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(t==='dark'||(!t&&d))document.documentElement.classList.add('dark')}catch(e){}})();
+    </script>
 </head>
 <body class="bg-base text-on-base antialiased">
 
@@ -87,5 +91,6 @@
     </footer>
 
     <script src="/src/assets/js/view_mode_toggle.js"></script>
+    <script src="/src/assets/js/analytics.js" defer></script>
 </body>
 </html>
