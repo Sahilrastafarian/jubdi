@@ -38,3 +38,6 @@ yarn-error.log*
 # Photos
 raw_photos/
 dist_photos/
+
+# Claude
+CLAUDE.md
