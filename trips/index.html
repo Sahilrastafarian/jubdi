@@ -50,7 +50,7 @@
 
         <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
             <a href="/" class="hover:text-brand transition">Home</a>
-            <a href="/blog/index.html" class="hover:text-brand transition">Blog</a>
+            <a href="/blog/" class="hover:text-brand transition">Blog</a>
             <span class="text-brand">Trips</span>
             <a href="/about/" class="hover:text-brand transition">About</a>
         </div>
@@ -71,6 +71,40 @@
         </div>
     </header>
 
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            <div class="rounded-2xl bg-surface border border-on-base/5 p-8 flex flex-col justify-between min-h-72">
+                <span class="text-[9px] uppercase tracking-widest font-bold text-brand border border-brand/30 px-3 py-1 rounded-full self-start">Coming Soon</span>
+                <div>
+                    <h3 class="font-serif text-2xl mb-3">Mahasu Snow Trek</h3>
+                    <p class="text-on-base/50 text-sm leading-relaxed">Summit at 3,180m. Cedar forests, frozen meadows, and a ridge view that makes every step worth it.</p>
+                </div>
+            </div>
+            <div class="rounded-2xl bg-surface border border-on-base/5 p-8 flex flex-col justify-between min-h-72">
+                <span class="text-[9px] uppercase tracking-widest font-bold text-brand border border-brand/30 px-3 py-1 rounded-full self-start">Coming Soon</span>
+                <div>
+                    <h3 class="font-serif text-2xl mb-3">Orchard Harvest Walk</h3>
+                    <p class="text-on-base/50 text-sm leading-relaxed">September through October. Walk the apple rows with the family that planted them, and take some home.</p>
+                </div>
+            </div>
+            <div class="rounded-2xl bg-surface border border-on-base/5 p-8 flex flex-col justify-between min-h-72">
+                <span class="text-[9px] uppercase tracking-widest font-bold text-brand border border-brand/30 px-3 py-1 rounded-full self-start">Coming Soon</span>
+                <div>
+                    <h3 class="font-serif text-2xl mb-3">Wood-Fire Village Dinner</h3>
+                    <p class="text-on-base/50 text-sm leading-relaxed">Siddu fresh off the steamer, local ghee, and an evening with the family that feeds the village.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="border border-on-base/10 rounded-2xl p-10 text-center">
+            <p class="text-[10px] uppercase tracking-widest text-brand font-bold mb-4">Be the first to know</p>
+            <p class="font-serif text-2xl italic mb-8 text-on-base/70">Message us on WhatsApp when you're ready to plan.</p>
+            <a href="https://wa.me/918287594094?text=Hi%2C%20I%27d%20like%20to%20know%20when%20Jubdi%20trips%20launch." target="_blank" rel="noopener" class="inline-flex items-center gap-3 bg-brand text-white px-8 py-4 rounded-full font-bold text-sm hover:opacity-90 transition">
+                Notify Me →
+            </a>
+        </div>
+    </main>
+
     <footer class="border-t border-on-base/5 py-20 px-6">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
             <div>
@@ -81,7 +115,7 @@
                 <div class="flex flex-col gap-3 text-[10px] font-bold uppercase tracking-widest">
                     <span class="text-xs text-on-base">Explore</span>
                     <div class="flex flex-col gap-2 text-on-base/60">
-                    <a href="/contact/index.html" class="hover:text-brand transition">Contact</a>
+                    <a href="/contact/" class="hover:text-brand transition">Contact</a>
                     <a href="/gallery/" class="hover:text-brand transition">Gallery</a>
                     </div>
                 </div>
@@ -101,6 +135,7 @@
     </footer>
 
     <script src="/src/assets/js/view_mode_toggle.js"></script>
+    <script src="/src/assets/js/whatsapp.js" defer></script>
     <script src="/src/assets/js/analytics.js" defer></script>
 </body>
 </html>

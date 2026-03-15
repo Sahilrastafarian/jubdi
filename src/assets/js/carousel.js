@@ -150,8 +150,10 @@
         if (!c) return;
         var loadVisible = setupLazyLoad(c);
         setupInfinite(c, loadVisible);
-        if (c.scrollWidth <= c.clientWidth) {
+        if (c.children.length <= 1) {
           c.style.justifyContent = 'center';
+          var hint = c.nextElementSibling;
+          if (hint && hint.tagName === 'P') hint.style.display = 'none';
         }
       });
     });

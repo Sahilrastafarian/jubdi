@@ -39,5 +39,6 @@ yarn-error.log*
 raw_photos/
 dist_photos/
 
-# Claude
-CLAUDE.md
+# Claude / Playwright MCP
+.claude/
+.playwright-mcp/
