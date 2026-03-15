@@ -17,6 +17,27 @@
     <meta property="og:url" content="https://jubdi.com/blog/local-life/winter-in-kufri/">
     <meta property="og:type" content="article">
 
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Winter Ritual of Siddu — Jubdi">
+    <meta name="twitter:description" content="A deep dive into the fermentation process that defines Himachali winter soul food, and where to find the last wood-fired kitchens in Kufri.">
+    <meta name="twitter:image" content="https://images.jubdi.com/blog/local-life/siddu-hero.webp">
+
+    <meta name="author" content="Jubdi">
+
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "The Winter Ritual of Siddu",
+        "description": "A deep dive into the fermentation process that defines Himachali winter soul food, and where to find the last wood-fired kitchens in Kufri.",
+        "image": "https://images.jubdi.com/blog/local-life/siddu-hero.webp",
+        "datePublished": "2026-02-18",
+        "url": "https://jubdi.com/blog/local-life/winter-in-kufri/",
+        "author": { "@type": "Organization", "name": "Jubdi", "url": "https://jubdi.com" },
+        "publisher": { "@type": "Organization", "name": "Jubdi", "url": "https://jubdi.com" }
+        }
+    </script>
+
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -33,7 +54,7 @@
         .prose p { margin-bottom: 2rem; font-size: 1.125rem; }
     </style>
     <script>
-        (function(){try{var t=localStorage.getItem('theme'),d=window.matchMedia('(prefers-color-scheme: dark)').matches;if(t==='dark'||(!t&&d))document.documentElement.classList.add('dark')}catch(e){}})();
+        (function(){try{if(localStorage.getItem('theme')!=='light')document.documentElement.classList.add('dark')}catch(e){}})();
     </script>
 </head>
 <body class="bg-base text-on-base antialiased">
@@ -44,10 +65,11 @@
         </div>
         <div class="flex gap-4 md:gap-10 text-[10px] md:text-xs font-bold uppercase tracking-widest text-on-base/60">
             <a href="/" class="hover:text-brand transition">Home</a>
-            <a href="/blog/index.html" class="text-brand transition">Blog</a>
+            <span class="text-brand">Blog</span>
             <a href="/trips/" class="hover:text-brand transition">Trips</a>
+            <a href="/about/" class="hover:text-brand transition">About</a>
         </div>
-        <button id="theme-toggle" class="p-2">
+        <button id="theme-toggle" aria-label="Toggle theme" class="p-2">
             <span class="dark:hidden text-lg">🌙</span>
             <span class="hidden dark:inline text-lg">☀️</span>
         </button>
@@ -94,10 +116,10 @@
             <p>Detailed explanation of the process. Since this text might be long, we break it up with a 50/50 grid next.</p>
 
             <div class="grid grid-cols-2 gap-4 my-16">
-                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface">
+                <div class="aspect-4/5 overflow-hidden rounded-2xl bg-surface">
                     <img src="https://images.jubdi.com/blog/local-life/ingredients-1.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Walnut filling">
                 </div>
-                <div class="aspect-[4/5] overflow-hidden rounded-2xl bg-surface">
+                <div class="aspect-4/5 overflow-hidden rounded-2xl bg-surface">
                     <img src="https://images.jubdi.com/blog/local-life/ingredients-2.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Local spices">
                 </div>
             </div>
@@ -107,7 +129,7 @@
         </main>
 
         <div class="max-w-5xl mx-auto px-6 mb-20">
-            <div class="aspect-[21/9] overflow-hidden rounded-3xl bg-surface">
+            <div class="aspect-21/9 overflow-hidden rounded-3xl bg-surface">
                 <img src="https://images.jubdi.com/blog/local-life/kitchen-wide.webp" class="w-full h-full object-cover grayscale hover:grayscale-0" alt="Wide shot of the Himalayan kitchen">
             </div>
         </div>
@@ -127,7 +149,6 @@
                 <div class="flex flex-col gap-3 text-[10px] font-bold uppercase tracking-widest">
                     <span class="text-xs text-on-base">Explore</span>
                     <div class="flex flex-col gap-2 text-on-base/60">
-                    <a href="/about/index.html" class="hover:text-brand transition">About</a>
                     <a href="/contact/index.html" class="hover:text-brand transition">Contact</a>
                     <a href="/gallery/" class="hover:text-brand transition">Gallery</a>
                     </div>

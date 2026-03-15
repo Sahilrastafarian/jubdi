@@ -12,10 +12,3 @@ if (toggleBtn) {
   });
 }
 
-// 3. Optional: Listen for system changes while the page is open
-window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
-    // Only auto-switch if the user hasn't made a manual choice
-    if (!localStorage.getItem('theme')) {
-        html.classList.toggle('dark', e.matches);
-    }
-});
